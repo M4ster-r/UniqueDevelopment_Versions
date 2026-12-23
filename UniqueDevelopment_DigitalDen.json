@@ -1,21 +1,6 @@
 {
-  "version": "1.0.2",
+  "version": "1.0.0",
   "changelog": [
-    {
-      "version": "1.0.2",
-      "date": "2026-12-24",
-      "changes": [
-        "TEST: Added new posters in Downtown",
-        "TEST: Improved lighting in Little Seoul"
-      ]
-    },
-    {
-      "version": "1.0.1",
-      "date": "2026-12-23",
-      "changes": [
-        "TEST: Fixed a door gap in Paleto Bay"
-      ]
-    },
     {
       "version": "1.0.0",
       "date": "2026-12-23",
